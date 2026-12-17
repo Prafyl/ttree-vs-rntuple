@@ -1,0 +1,25 @@
+# Data files (too large for Git)
+*.root
+/data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Dask and SLURM output
+dask-worker-space/
+dask-scratch-space/
+slurm-*.out
+
+# ROOT ACLiC build files
+*_C.d
+*_C.so
+*_C_ACLiC_dict_rdict.pcm
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

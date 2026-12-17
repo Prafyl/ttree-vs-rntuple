@@ -1,0 +1,11 @@
+name: ttree-vs-rntuple
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - root>=6.36  # first release with the RNTuple API out of experimental
+  - dask
+  - distributed
+  - dask-jobqueue
+  - pandas
+  - matplotlib
